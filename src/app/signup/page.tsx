@@ -48,7 +48,7 @@ const SignupPage = () => {
 
     try {
       const res = await fetch(
-        "https://chosen-millie-abdulrehmankashif-fdcd41d5.koyeb.app/api/v1/signup",
+        "https://shopping-store-backend.vercel.app/api/v1/signup",
         {
           method: "POST",
           body: formData,

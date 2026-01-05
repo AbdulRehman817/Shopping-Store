@@ -24,7 +24,7 @@ export default function AdminGuard({ children }: Props) {
     const fetchUser = async () => {
       try {
         const res = await fetch(
-          "https://chosen-millie-abdulrehmankashif-fdcd41d5.koyeb.app/api/v1/profile",
+          "https://shopping-store-backend.vercel.app/api/v1/profile",
           {
             headers: { Authorization: `Bearer ${token}` },
           }

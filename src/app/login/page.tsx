@@ -22,7 +22,7 @@ const LoginPage = () => {
 
     try {
       const res = await fetch(
-        "https://chosen-millie-abdulrehmankashif-fdcd41d5.koyeb.app/api/v1/login",
+        "https://shopping-store-backend.vercel.app/api/v1/login",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

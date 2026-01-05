@@ -20,7 +20,7 @@ export default function AdminUsersPage() {
     const fetchUsers = async () => {
       const token = localStorage.getItem("token");
       const res = await fetch(
-        "https://chosen-millie-abdulrehmankashif-fdcd41d5.koyeb.app/api/v1/admin/users",
+        "https://shopping-store-backend.vercel.app/api/v1/admin/users",
         {
           headers: { Authorization: `Bearer ${token}` },
         }

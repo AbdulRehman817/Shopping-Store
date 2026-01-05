@@ -26,7 +26,7 @@ export default function AdminProductsPage() {
     const getProducts = async () => {
       try {
         const res = await axios.get(
-          "https://chosen-millie-abdulrehmankashif-fdcd41d5.koyeb.app/api/v1/getProduct"
+          "https://shopping-store-backend.vercel.app/api/v1/getProduct"
         );
         setProducts(res.data.products || []);
       } catch (err) {
